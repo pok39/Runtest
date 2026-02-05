@@ -1,0 +1,4 @@
+Run Tests
+
+make tests
+./tests/test_cases
